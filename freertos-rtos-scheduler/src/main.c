@@ -13,7 +13,7 @@
  *   Priority 2           — LoggerTask     : 50 ms UART flush
  *   Priority 1 (lowest)  — MonitorTask    : 1 s stats report
  *
- * @author  Your Name
+ * @author  Chenna Sainath
  * @date    2025
  */
 
